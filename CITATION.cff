@@ -1,9 +1,42 @@
 cff-version: 1.2.0
-message: "If you use this software or the generated interatomic potentials in your research, please cite this repository."
-title: "Generation of interatomic potentials for systems including liquid alkali metals, liquid lead-lithium alloys and helium"
+message: "If you use this software or dataset in your research, please cite the associated article."
+title: "CNT-HENRY-He-PbLi-MOLLIQ: Simulation data and scripts for Henry's constant of He in liquid Pb-Li alloys"
 authors:
   - family-names: "Alvarez-Galera"
     given-names: "Edgar"
     affiliation: "Universitat Politècnica de Catalunya (UPC)"
+  - family-names: "Laria"
+    given-names: "Daniel"
+  - family-names: "Mazzanti"
+    given-names: "Ferran"
+    affiliation: "Universitat Politècnica de Catalunya (UPC)"
+  - family-names: "Batet"
+    given-names: "Lluis"
+    affiliation: "Universitat Politècnica de Catalunya (UPC)"
+  - family-names: "Marti"
+    given-names: "Jordi"
+    affiliation: "Universitat Politècnica de Catalunya (UPC)"
 repository-code: "https://github.com"
+url: "https://www.sciencedirect.com/science/article/pii/S0167732225008955"
 license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Alvarez-Galera"
+      given-names: "Edgar"
+    - family-names: "Laria"
+      given-names: "Daniel"
+    - family-names: "Mazzanti"
+      given-names: "Ferran"
+    - family-names: "Batet"
+      given-names: "Lluis"
+    - family-names: "Marti"
+      given-names: "Jordi"
+  title: "Henry's constant of helium in liquid lead-lithium alloys"
+  journal: "Journal of Molecular Liquids"
+  volume: 432
+  pages: "127719"
+  year: 2025
+  publisher:
+    name: "Elsevier"
+  url: "https://www.sciencedirect.com/science/article/pii/S0167732225008955"
