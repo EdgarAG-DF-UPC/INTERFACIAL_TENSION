@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or the generated interatomic potentials in your research, please cite this repository."
+title: "Generation of interatomic potentials for systems including liquid alkali metals, liquid lead-lithium alloys and helium"
+authors:
+  - family-names: "Alvarez-Galera"
+    given-names: "Edgar"
+    affiliation: "Universitat Politècnica de Catalunya (UPC)"
+repository-code: "https://github.com"
+license: MIT
